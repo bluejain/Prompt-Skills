@@ -2,6 +2,8 @@
 name: concept-to-3d-prompts
 description: 用户发原画/概念图要转3D游戏角色渲染时调用。分析原画设计，结合四版结构生成适配提示词，默认Gemini Neon高2K同一对话依次出图。
 ---
+> 此 skill 由 Muse 生成。
+
 # 概念图转3D四版 Skill
 
 ## 触发
