@@ -1,0 +1,3 @@
+interface:
+  display_name: "原画转3D模型"
+  short_description: "从角色、道具或场景原画生成灰模、成品渲染与一致的建模三视图"
